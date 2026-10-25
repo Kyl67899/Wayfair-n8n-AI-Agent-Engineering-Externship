@@ -30,5 +30,12 @@
 - Level: Hard
 - Tech stack: n8n and AI or LLM
 - Description:
-  - Google Docs: 
+  - Google Docs: https://docs.google.com/presentation/d/1eYAZR2zJOTK9uAstB5KzBLGt4u_0llFnTnfoLFC1vVE/edit?usp=sharing
   - Loom Video: 
+
+Summary: 
+Built multiple AI Agents using n8n, enabling automated workflows for trend detection, competitor tracking, and marketing content generation.
+
+Conducted in-depth trend analysis across the home good sector, identifying patterns in consumer demand, style preferences, and design narratives; tracked competitor pricing, launches, and campaigns to extract structured insights.
+
+Consolidated agent outputs into a live updating google sheets dashboard, integrating trend signals, competivites benchmarks and AI generated insights to support category decision-making.
